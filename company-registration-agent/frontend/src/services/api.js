@@ -72,9 +72,11 @@ export const documentAPI = {
 
 // ─── AI Agent ──────────────────────────────────────────────────────────────
 export const aiAPI = {
-  chat:              (data) => api.post('/ai/chat', data),
-  analyzeBusiness:   (data) => api.post('/ai/analyze-business', data),
-  generateChecklist: (data) => api.post('/ai/generate-checklist', data),
+  chat:               (data) => api.post('/ai/chat', data),
+  analyzeBusiness:    (data) => api.post('/ai/analyze-business', data),
+  generateChecklist:  (data) => api.post('/ai/generate-checklist', data),
+  getConversation:    ()     => api.get('/ai/conversation'),
+  clearConversation:  ()     => api.delete('/ai/conversation'),
 }
 
 // ─── Notifications ─────────────────────────────────────────────────────────

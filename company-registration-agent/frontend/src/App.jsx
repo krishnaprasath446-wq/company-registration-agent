@@ -20,6 +20,7 @@ import Notifications          from './pages/Notifications'
 import Profile                from './pages/Profile'
 import AdminDashboard         from './pages/AdminDashboard'
 import AdminApplicationReview from './pages/AdminApplicationReview'
+import NotFound               from './pages/NotFound'
 
 // ─── Layouts ─────────────────────────────────────────────────────────────────
 
@@ -120,7 +121,7 @@ function AppRoutes() {
       </Route>
 
       {/* ── Fallback ── */}
-      <Route path="*" element={<Navigate to="/" replace />} />
+      <Route path="*" element={<NotFound />} />
     </Routes>
   )
 }
