@@ -1,6 +1,11 @@
 const mongoose = require('mongoose')
-const { v4: uuidv4 } = require('uuid')
 
+// Simple unique application number — no uuid needed
+const generateAppNumber = () => {
+  const ts   = Date.now().toString(36).toUpperCase()
+  const rand = Math.random().toString(36).substring(2, 6).toUpperCase()
+  return `REG-${ts}-${rand}`
+}
 const APPLICATION_STATUSES = [
   'Application Created',
   'Business Information Pending',
@@ -48,7 +53,7 @@ const applicationSchema = new mongoose.Schema(
     applicationNumber: {
       type:    String,
       unique:  true,
-      default: () => `REG-${Date.now().toString(36).toUpperCase()}-${uuidv4().slice(0, 4).toUpperCase()}`,
+      default: generateAppNumber,
     },
     registrationType: {
       type: String,

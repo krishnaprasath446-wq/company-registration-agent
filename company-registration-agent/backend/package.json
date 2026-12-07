@@ -25,8 +25,8 @@
     "mongoose": "^8.24.12",
     "multer": "^2.5.0",
     "nodemailer": "^9.1.1",
-    "pdf-parse": "^2.2.2",
-    "pdfkit": "^0.21.0",
+    "pdf-parse": "^1.1.1",
+    "pdfkit": "^0.13.0",
     "uuid": "^14.0.3"
   },
   "devDependencies": {

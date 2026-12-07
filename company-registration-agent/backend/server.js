@@ -11,8 +11,11 @@ const errorHandler   = require('./middleware/errorHandler')
 
 const authRoutes         = require('./routes/authRoutes')
 const businessRoutes     = require('./routes/businessRoutes')
+const applicationRoutes  = require('./routes/applicationRoutes')
+const documentRoutes     = require('./routes/documentRoutes')
 const aiRoutes           = require('./routes/aiRoutes')
 const notificationRoutes = require('./routes/notificationRoutes')
+const adminRoutes        = require('./routes/adminRoutes')
 
 // ─── App setup ───────────────────────────────────────────────────────────────
 
@@ -67,8 +70,11 @@ app.get('/api/health', (req, res) => {
 
 app.use('/api/auth',          authRoutes)
 app.use('/api/business',      businessRoutes)
+app.use('/api/applications',  applicationRoutes)
+app.use('/api/documents',     documentRoutes)
 app.use('/api/ai',            aiRoutes)
 app.use('/api/notifications', notificationRoutes)
+app.use('/api/admin',         adminRoutes)
 
 // ─── 404 handler ──────────────────────────────────────────────────────────────
 

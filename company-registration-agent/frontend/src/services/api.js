@@ -86,10 +86,11 @@ export const notificationAPI = {
 
 // ─── Admin ─────────────────────────────────────────────────────────────────
 export const adminAPI = {
-  getDashboard:    ()           => api.get('/admin/dashboard'),
-  getApplications: ()           => api.get('/admin/applications'),
-  reviewApp:       (id, data)   => api.put(`/admin/applications/${id}/review`, data),
-  getUsers:        ()           => api.get('/admin/users'),
+  getDashboard:      ()         => api.get('/admin/dashboard'),
+  getApplications:   (params)   => api.get('/admin/applications', { params }),
+  getApplicationById:(id)       => api.get(`/admin/applications/${id}`),
+  reviewApp:         (id, data) => api.put(`/admin/applications/${id}/review`, data),
+  getUsers:          ()         => api.get('/admin/users'),
 }
 
 export default api
